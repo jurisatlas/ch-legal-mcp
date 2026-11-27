@@ -1,148 +1,110 @@
-# Switzerland Legal Research MCP Server (`ch-legal-mcp`)
+[← All JurisAtlas Jurisdictions](https://github.com/jurisatlas) · [Unified Multi-Country Installer](https://github.com/jurisatlas/cli) · [Interactive Setup Guide](https://jurisatlas.github.io)
 
-**[Deutsch](#lang-de) | [Français](#lang-fr) | [Italiano](#lang-it) | [English Documentation](#english-documentation)**
+**Languages:** **English** | [Deutsch](docs/README.de.md) | [Français](docs/README.fr.md) | [Italiano](docs/README.it.md)
 
----
+# Switzerland Official Legal Research for Your AI Assistant (`ch-legal-mcp`)
 
-<a id="lang-de"></a>
-## Rechts- und Rechtsprechungs-MCP-Server (`ch-legal-mcp`) — Deutsch
+Connect your desktop AI assistant directly to official **Switzerland (CH)** legislation, official gazettes, and multi-tier court decisions (First Instance, Cantonal & Federal Appellate Courts, and Supreme / Constitutional courts) with honest citation verification and full HTML/PDF text extraction.
 
-### Über dieses Repository
-
-Dieses Repository stellt einen Model Context Protocol (MCP) Server bereit, der Ihre KI-Anwendung (Claude Desktop, Cursor, Windsurf, VS Code / Copilot, Cline, Continue.dev oder Antigravity) direkt mit den amtlichen Gesetzesportalen und den mehrstufigen Rechtsprechungsdatenbanken für **Switzerland** (1. Instanz, Berufungs-/Kantons-/Oberlandesgerichte sowie Höchst- und Verfassungsgerichte) verbindet.
-
-### Installation (Auswahl Ihrer KI-Anwendung)
-
-1. **Herunterladen:** Klicken Sie oben rechts auf **`<> Code` -> `Download ZIP`** und entpacken Sie das Archiv auf Ihrem Computer.
-2. **Installationsassistent starten:** Doppelklicken Sie auf **`Click_Here_To_Install_Windows.bat`** (Windows) oder **`Click_Here_To_Install_Mac.command`** (macOS).
-3. **KI-Programm auswählen:** Wählen Sie im Fenster die von Ihnen genutzten KI-Programme aus (Claude, Cursor, Windsurf, VS Code, Antigravity), klicken Sie auf Installieren und starten Sie Ihre KI-Anwendung neu.
-
-**Sicherheitshinweis:** Das Installationsprogramm arbeitet vollständig im Nur-Lese-Modus (Read-Only) und greift auf keinerlei persönliche Dateien auf Ihrem System zu.
-
-### Gerichtsinstanzen und amtliche Datenquellen
-
-| Instanz | Abgedeckte Gerichte |
-|:---|:---|
-| **1. Instanz (Eingangsgerichte)** | Bezirksgerichte / Tribunaux de district / Preture & First-Instance Administrative Authorities across 26 Cantons |
-| **2. Instanz (Kantons-, Ober- und Berufungsgerichte)** | 26 Cantonal Supreme & Appellate Courts (Obergerichte / Kantonsgerichte / Tribunaux cantonaux) & Federal Courts (BVGer, BStGer, BPatGer) |
-| **3. Instanz (Höchst- und Verfassungsgerichte)** | Schweizerisches Bundesgericht / Tribunal fédéral / Tribunale federale (BGer / TF — bger.ch) |
-
-- **Fedlex - Swiss Federal Legislation API (fedlex.admin.ch):** [https://www.fedlex.admin.ch](https://www.fedlex.admin.ch) (`fedlex.admin.ch`, `admin.ch`)
-- **Entscheidsuche.ch Unified Federal & 26-Canton Case Law Aggregator + BGer Eurospider:** [https://entscheidsuche.ch](https://entscheidsuche.ch) (`bger.ch`, `entscheidsuche.ch`, `bvger.ch`, `bstger.ch`)
+**Free & Open Source (MIT)** · **Read-Only Official Portals** · **Zero API Keys** · **Never Touches Personal Files** · **1-Click Uninstall**
 
 ---
 
-<a id="lang-fr"></a>
-## Serveur MCP de Législation et Jurisprudence (`ch-legal-mcp`) — Français
+## Easy Setup for Lawyers & Researchers (No Coding, No ZIP Needed)
 
-### À propos de ce dépôt
+> [!TIP]
+> **1-File Auto-Downloading Installer:** Download just the single installer file below and double-click it — **no ZIP extraction needed**. It automatically fetches the latest `ch-legal-mcp` files from GitHub in the background, installs persistently into your local app folder, and opens the visual setup window.
+> - **Windows:** Download **[`Click_Here_To_Install_Windows.bat`](https://github.com/jurisatlas/ch-legal-mcp/raw/main/Click_Here_To_Install_Windows.bat)** and double-click it.
+> - **macOS:** Download **[`Click_Here_To_Install_Mac.command`](https://github.com/jurisatlas/ch-legal-mcp/raw/main/Click_Here_To_Install_Mac.command)** and double-click it.
+> - *Prefer an offline full archive?* You can also download the optional complete ZIP via **`<> Code` → `Download ZIP`** or **[Releases](https://github.com/jurisatlas/ch-legal-mcp/releases)** — the launcher works both standalone and inside an extracted folder.
+> - *Want multiple countries or a 1-click Claude Desktop `.mcpb` bundle?* Use the **[Unified Multi-Country Installer (`jurisatlas/cli`)](https://github.com/jurisatlas/cli)**, **[Unified Server (`jurisatlas-mcp`)](https://github.com/jurisatlas/jurisatlas-mcp)**, or **[jurisatlas.github.io](https://jurisatlas.github.io)**.
 
-Ce dépôt fournit un serveur Model Context Protocol (MCP) reliant directement votre application d'intelligence artificielle (Claude Desktop, Cursor, Windsurf, VS Code / Copilot, Cline, Continue.dev ou Antigravity) aux portails législatifs officiels et aux bases de jurisprudence multi-niveaux pour **Switzerland** (juridictions de première instance, tribunaux cantonaux / cours d'appel et juridictions suprêmes ou constitutionnelles).
+1. **Download 1 File:** Click the Windows (`.bat`) or macOS (`.command`) link above (or download the optional full ZIP).
+2. **Double-Click to Launch:** The self-bootstrapping launcher fetches all required `ch-legal-mcp` files automatically from GitHub in the background and opens the visual setup window.
+3. **Connect & Restart:** Review your **auto-detected AI apps**, click **Install to Selected AI Clients**, and restart your AI app. The server installs persistently to `%LOCALAPPDATA%\JurisAtlas\ch-legal-mcp` (Windows) or `~/.jurisatlas/ch-legal-mcp` (macOS), so you can delete the downloaded file afterward.
 
-### Installation rapide (Sélection de votre client IA)
+**Supported AI Applications:**
+- **Auto-configured locally:** Claude Desktop & Claude Code CLI, Cursor, VS Code (GitHub Copilot / Cline / Roo Code), Windsurf, Google Antigravity & Gemini CLI, LM Studio, OpenAI Codex CLI, and Continue.dev.
+- **ChatGPT Desktop / Web & Claude Web:** Connect via a live HTTPS MCP URL (`--transport streamable-http`, see below).
 
-1. **Téléchargement :** Cliquez sur **`<> Code` -> `Download ZIP`** en haut à droite et extrayez le dossier sur votre ordinateur.
-2. **Lancement de l'assistant :** Double-cliquez sur **`Click_Here_To_Install_Windows.bat`** (Windows) ou **`Click_Here_To_Install_Mac.command`** (macOS).
-3. **Choix de l'application IA :** Cochez les applications IA que vous utilisez (Claude, Cursor, Windsurf, VS Code, Antigravity), lancez l'installation automatique et redémarrez votre application IA.
+### How to Connect via MCP Link / JSON
 
-**Note de sécurité :** L'utilitaire fonctionne exclusivement en lecture seule (read-only) et n'accède à aucun fichier personnel sur votre ordinateur.
+- **1-Click App Deep Links & Claude `.mcpb`:** Open **[jurisatlas.github.io](https://jurisatlas.github.io)** for 1-click **Cursor** (`cursor://...`) and **VS Code** (`vscode:mcp/...`) install buttons and the drag-and-drop **Claude Desktop `.mcpb`** bundle.
+- **Direct Local MCP JSON (No Git Required):** Open the Developer Reference below and paste the `uvx` JSON block into your AI app's MCP settings (`mcpServers` for Claude / Cursor / Windsurf / Antigravity / LM Studio, or `"servers"` + `"type": "stdio"` for VS Code).
+- **Live Pasteable HTTPS MCP URL (`https://.../mcp`):** For ChatGPT Desktop/Web or Claude Web Connectors, run `ch-legal-mcp --transport streamable-http --host 0.0.0.0 --port 8000` (or deploy the unified **[`jurisatlas-mcp`](https://github.com/jurisatlas/jurisatlas-mcp)** with 1 click on FastMCP Cloud or Render) and paste your `https://.../mcp` endpoint URL.
 
-### Hiérarchie juridictionnelle et sources officielles
+<details>
+<summary><b>Seeing a Windows SmartScreen or macOS Gatekeeper security popup? (Normal & Safe)</b></summary>
 
-| Degré de juridiction | Juridictions couvertes |
-|:---|:---|
-| **1er degré (Première instance)** | Bezirksgerichte / Tribunaux de district / Preture & First-Instance Administrative Authorities across 26 Cantons |
-| **2nd degré (Juridictions cantonales, régionales et cours d'appel)** | 26 Cantonal Supreme & Appellate Courts (Obergerichte / Kantonsgerichte / Tribunaux cantonaux) & Federal Courts (BVGer, BStGer, BPatGer) |
-| **Juridictions suprêmes et constitutionnelles** | Schweizerisches Bundesgericht / Tribunal fédéral / Tribunale federale (BGer / TF — bger.ch) |
+- **Windows (Microsoft Defender SmartScreen):** Click **More info** → **Run anyway**.
+- **macOS (Gatekeeper / macOS Sequoia):** Open **System Settings → Privacy & Security**, scroll down to the blocked file notice, and click **Open Anyway**.
+- **Why does this appear?** Community open-source scripts without a paid commercial code-signing certificate trigger the default OS warning. Every line of installer and server code in this repository is publicly readable.
 
-- **Fedlex - Swiss Federal Legislation API (fedlex.admin.ch):** [https://www.fedlex.admin.ch](https://www.fedlex.admin.ch) (`fedlex.admin.ch`, `admin.ch`)
-- **Entscheidsuche.ch Unified Federal & 26-Canton Case Law Aggregator + BGer Eurospider:** [https://entscheidsuche.ch](https://entscheidsuche.ch) (`bger.ch`, `entscheidsuche.ch`, `bvger.ch`, `bstger.ch`)
+</details>
 
----
-
-<a id="lang-it"></a>
-## Server MCP di Legislazione e Giurisprudenza (`ch-legal-mcp`) — Italiano
-
-### Informazioni su questo repository
-
-Questo repository fornisce un server Model Context Protocol (MCP) che collega la vostra applicazione IA (Claude Desktop, Cursor, Windsurf, VS Code / Copilot, Cline, Continue.dev o Antigravity) direttamente ai portali legislativi ufficiali e alle banche dati giurisprudenziali per **Switzerland** (tribunali di primo grado, tribunali cantonali / corti d'appello e corti supreme o costituzionali).
-
-### Installazione rapida (Selezione del client IA)
-
-1. **Download:** Fare clic su **`<> Code` -> `Download ZIP`** ed estrarre la cartella sul computer.
-2. **Avvio:** Fare doppio clic su **`Click_Here_To_Install_Windows.bat`** (Windows) o **`Click_Here_To_Install_Mac.command`** (macOS).
-3. **Scelta dell'applicazione IA:** Selezionare i programmi IA utilizzati (Claude, Cursor, Windsurf, VS Code, Antigravity), avviare l'installazione e riavviare il client IA selezionato.
-
-**Nota sulla sicurezza:** Lo strumento opera esclusivamente in sola lettura e non accede ai file personali presenti sul computer.
-
-### Gradi di giudizio e fonti ufficiali
-
-| Grado di giudizio | Organi giudiziari coperti |
-|:---|:---|
-| **Primo grado (Tribunali di prima istanza)** | Bezirksgerichte / Tribunaux de district / Preture & First-Instance Administrative Authorities across 26 Cantons |
-| **Secondo grado (Tribunali cantonali / Corti d'Appello)** | 26 Cantonal Supreme & Appellate Courts (Obergerichte / Kantonsgerichte / Tribunaux cantonaux) & Federal Courts (BVGer, BStGer, BPatGer) |
-| **Corti Supreme e Costituzionali** | Schweizerisches Bundesgericht / Tribunal fédéral / Tribunale federale (BGer / TF — bger.ch) |
-
-- **Fedlex - Swiss Federal Legislation API (fedlex.admin.ch):** [https://www.fedlex.admin.ch](https://www.fedlex.admin.ch) (`fedlex.admin.ch`, `admin.ch`)
-- **Entscheidsuche.ch Unified Federal & 26-Canton Case Law Aggregator + BGer Eurospider:** [https://entscheidsuche.ch](https://entscheidsuche.ch) (`bger.ch`, `entscheidsuche.ch`, `bvger.ch`, `bstger.ch`)
+**Safety & 1-Click Uninstall:** Runs strictly read-only against public official legal portals and never accesses your documents, emails, or browser data. Before editing any AI config file, the installer creates a timestamped backup and writes atomically. To remove everything cleanly at any time, reopen the same visual installer and click **Uninstall / Remove**.
 
 ---
 
-<a id="english-documentation"></a>
-## English Documentation
+## Try It Right Away: 3 Copy-Paste Starter Prompts
 
-Model Context Protocol (MCP) server providing live, read-only access to **Switzerland (CH)** legislation, official gazettes, multi-tier judicial decisions (First Instance, Regional/Cantonal/Appellate, and Supreme/Constitutional courts, including HTML and PDF full-text extraction), and statutory citation verification across all major AI clients (**ChatGPT Desktop, OpenAI Codex CLI, Claude Desktop, Claude Code CLI, Cursor, Windsurf, VS Code / GitHub Copilot / Cline / Roo Code, Google Antigravity / Gemini CLI, Perplexity, and Continue.dev**).
-
----
-
-### Interactive Desktop Setup (Select Your AI Assistant)
-
-This package includes a graphical installer for legal practitioners and non-technical users that lets you select which AI application(s) you use:
-
-1. **Download:** Click **`<> Code`** at the top right of this repository, select **`Download ZIP`**, and extract the folder to your computer.
-2. **Run the Setup Utility:**
-   - **Windows:** Double-click `Click_Here_To_Install_Windows.bat`
-   - **macOS:** Double-click `Click_Here_To_Install_Mac.command`
-3. **Select Your AI Client(s) & Connect:** Check the box(es) for the AI assistant(s) installed on your computer (**ChatGPT Desktop & OpenAI Codex CLI**, **Claude Desktop & Claude Code CLI**, **Cursor**, **Windsurf**, **VS Code / GitHub Copilot / Cline / Roo Code**, **Google Antigravity / Gemini CLI**, or **Perplexity / Continue.dev**), click **Install to Selected AI Clients**, and restart your selected AI application.
-
-**System Integrity Note:** The setup utility operates strictly in read-only mode with respect to your personal files and documents. It installs an isolated Python runtime inside the extracted folder and registers the server entry only in the AI client configuration files you select.
+1. **Citation Verification:**
+   > Verify `BGE 149 III 12 or SR 220 (OR/CO)` in official Switzerland registries, report whether it is a `VERIFIED_OFFICIAL_RECORD` or `UNCONFIRMED_WEB_MATCH`, and summarize the key holding or statutory rule with official links.
+2. **Statute & Precedent Research:**
+   > Research controlling Switzerland legislation and recent appellate/supreme court decisions on commercial contract termination, citing only verified official sources with clickable URLs.
+3. **Court Hierarchy & Appeal Path:**
+   > Map the 3-tier court hierarchy in Switzerland (First Instance → Cantonal & Federal Appellate Courts → Supreme / Constitutional) for an administrative dispute and retrieve recent decisions from the appellate tier.
 
 ---
 
-### Multi-Tier Judicial Hierarchy & Live Indexed National Archives
-
-This server performs live queries across the full judicial hierarchy and official legal archives of **Switzerland**, extracting full text from both HTML pages and official court/gazette PDF judgments:
+## Covered Courts & Official Portals
 
 | Judicial Tier | Covered Courts & Tribunals |
 |:---|:---|
 | **Tier 1 — First Instance** | Bezirksgerichte / Tribunaux de district / Preture & First-Instance Administrative Authorities across 26 Cantons |
-| **Tier 2 — Regional / Cantonal / Appellate** | 26 Cantonal Supreme & Appellate Courts (Obergerichte / Kantonsgerichte / Tribunaux cantonaux) & Federal Courts (BVGer, BStGer, BPatGer) |
+| **Tier 2 — Cantonal & Federal Appellate Courts** | 26 Cantonal Supreme & Appellate Courts (Obergerichte / Kantonsgerichte / Tribunaux cantonaux) & Federal Courts (BVGer, BStGer, BPatGer) |
 | **Tier 3 — Supreme & Constitutional** | Schweizerisches Bundesgericht / Tribunal fédéral / Tribunale federale (BGer / TF — bger.ch) |
 
-#### Official Portals & Live Indexed Domains
-
-- **National Legislation & Official Gazette:** Fedlex - Swiss Federal Legislation API (fedlex.admin.ch) — [https://www.fedlex.admin.ch](https://www.fedlex.admin.ch)
-  - *Indexed Legislation Domains:* `fedlex.admin.ch`, `admin.ch`
-- **Court Decisions & Jurisprudence Archives:** Entscheidsuche.ch Unified Federal & 26-Canton Case Law Aggregator + BGer Eurospider — [https://entscheidsuche.ch](https://entscheidsuche.ch)
-  - *Indexed Judicial & Open Case Law Domains:* `bger.ch`, `entscheidsuche.ch`, `bvger.ch`, `bstger.ch`
-
----
-
-### Available MCP Tools
-
-| Tool | Description |
-|:---|:---|
-| `search_legislation` | Searches enacted statutes, codes, decrees, and official gazette publications in Switzerland. |
-| `search_case_law` | Searches national jurisprudence and open judicial archives for Switzerland. |
-| `search_tiered_court_decisions` | Filters case law specifically by judicial instance (`first_instance`, `appellate_regional`, `supreme_constitutional`) or specific regional/cantonal/district court. |
-| `list_court_hierarchy` | Returns the complete 3-tier court structure and supported regional court filters for Switzerland. |
-| `get_legal_document_markdown` | Retrieves full statutory or judicial texts (both HTML and official `.pdf` court judgments) and converts them into clean Markdown. |
-| `verify_citation` | Validates statutory and case law citations against official registries. |
+- **Official Legislation & Gazette:** Fedlex - Swiss Federal Legislation API (fedlex.admin.ch) — [https://www.fedlex.admin.ch](https://www.fedlex.admin.ch) (`fedlex.admin.ch`, `admin.ch`)
+- **Court Decisions & Jurisprudence:** Entscheidsuche.ch Unified Federal & 26-Canton Case Law Aggregator + BGer Eurospider — [https://entscheidsuche.ch](https://entscheidsuche.ch) (`bger.ch`, `entscheidsuche.ch`, `bvger.ch`, `bstger.ch`)
 
 ---
 
 <details>
-<summary><b>Manual Configuration for Developers (Optional)</b></summary>
+<summary><b>Developer & Technical Reference (6 MCP Tools, 3 Prompts, uvx, Manual JSON & Streamable HTTP)</b></summary>
+
+### Standardized MCP Tools (6 Tools)
+
+| Tool | Description |
+|:---|:---|
+| `search_legislation` | Searches enacted statutes, codes, regulations, and official gazettes in Switzerland. Returns `source_tier` (`official_registry_api` vs `web_search_fallback`) and structured `warnings`. |
+| `search_case_law` | Searches national jurisprudence and judicial archives for Switzerland, tagging official API vs web fallback hits. |
+| `search_tiered_court_decisions` | Filters case law by judicial instance (`first_instance`, `appellate_regional` — Cantonal & Federal Appellate Courts, `supreme_constitutional`) or a sub-portal key. |
+| `list_court_hierarchy` | Returns the complete 3-tier court structure and official sub-portal keys for Switzerland. |
+| `get_legal_document_markdown` | Fetches full statutory or judgment text (HTML or `.pdf`) and converts it to clean paginated Markdown. |
+| `verify_citation` | Verifies legal citations against live sources, returning `VERIFIED_OFFICIAL_RECORD` only for official registry API hits, `UNCONFIRMED_WEB_MATCH` for web fallback hits, or `NOT_FOUND`. |
+
+### Built-in MCP Prompts (3 Native Prompts)
+
+- `verify_citations_in_draft` — Extract and audit every Switzerland citation in a legal brief, memo, or contract.
+- `research_statute_and_precedent` — Research controlling statutes and multi-tier case law for a legal issue.
+- `map_court_hierarchy` — Map the 3-tier court escalation path and locate appellate decisions.
+
+### Run Directly with `uvx` (No Git Required)
+
+```bash
+uvx --from https://github.com/jurisatlas/ch-legal-mcp/archive/refs/heads/main.zip ch-legal-mcp
+```
+
+### Remote HTTPS / Streamable HTTP Mode (ChatGPT Desktop / Web & Claude Web)
+
+```bash
+uvx --from https://github.com/jurisatlas/ch-legal-mcp/archive/refs/heads/main.zip ch-legal-mcp --transport streamable-http --host 127.0.0.1 --port 8000
+```
+
+### Manual JSON Configuration
+
+**Claude Desktop / Cursor / Windsurf / Antigravity / LM Studio (`mcpServers`):**
 
 ```json
 {
@@ -153,9 +115,38 @@ This server performs live queries across the full judicial hierarchy and officia
         "--from",
         "https://github.com/jurisatlas/ch-legal-mcp/archive/refs/heads/main.zip",
         "ch-legal-mcp"
-      ]
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
     }
   }
 }
 ```
+
+**VS Code (`Code/User/mcp.json` — uses `"servers"` + `"type": "stdio"`):**
+
+```json
+{
+  "servers": {
+    "ch-legal-mcp": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--from",
+        "https://github.com/jurisatlas/ch-legal-mcp/archive/refs/heads/main.zip",
+        "ch-legal-mcp"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}
+```
+
 </details>
+
+---
+
+> **Not Legal Advice:** JurisAtlas is an open-source legal research aid, not legal advice. Always verify statutes and judgments against official gazettes and court registries before relying on them in legal work. Only `VERIFIED_OFFICIAL_RECORD` results come from structured official APIs; `UNCONFIRMED_WEB_MATCH` results come from indexed web search fallback and require manual verification. Released under the [MIT License](LICENSE).

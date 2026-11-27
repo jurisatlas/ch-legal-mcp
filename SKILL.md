@@ -12,9 +12,10 @@ Use this skill whenever the user asks a legal question, drafts a pleading or con
 
 ## Verification & Research Rules
 
-1. **Citation Verification:** Never fabricate a statutory provision or case citation. Query `search_legislation`, `search_case_law`, `search_tiered_court_decisions`, or `verify_citation` before citing any authority (e.g., `BGE 149 III 12 or SR 220 (OR/CO)`).
+1. **Honest Citation Verification:** Never fabricate a statutory provision or case citation. Query `search_legislation`, `search_case_law`, `search_tiered_court_decisions`, or `verify_citation` before citing any authority (e.g., `BGE 149 III 12 or SR 220 (OR/CO)`). Clearly distinguish `VERIFIED_OFFICIAL_RECORD` (`official_registry_api`) from `UNCONFIRMED_WEB_MATCH` (`web_search_fallback`) and surface any `warnings`.
 2. **Multi-Tier Judicial Coverage:**
-   - **First Instance (Trial / Municipal / District):** Bezirksgerichte / Tribunaux de district / Preture & First-Instance Administrative Authorities across 26 Cantons
-   - **Second Instance (Cantonal / Regional / Appellate):** 26 Cantonal Supreme & Appellate Courts (Obergerichte / Kantonsgerichte / Tribunaux cantonaux) & Federal Courts (BVGer, BStGer, BPatGer)
-   - **Supreme & Constitutional Instance:** Schweizerisches Bundesgericht / Tribunal fédéral / Tribunale federale (BGer / TF — bger.ch)
+   - **Tier 1 — First Instance:** Bezirksgerichte / Tribunaux de district / Preture & First-Instance Administrative Authorities across 26 Cantons
+   - **Tier 2 — Cantonal & Federal Appellate Courts:** 26 Cantonal Supreme & Appellate Courts (Obergerichte / Kantonsgerichte / Tribunaux cantonaux) & Federal Courts (BVGer, BStGer, BPatGer)
+   - **Tier 3 — Supreme & Constitutional:** Schweizerisches Bundesgericht / Tribunal fédéral / Tribunale federale (BGer / TF — bger.ch)
    - **Primary Tiered Database:** Entscheidsuche.ch Unified Federal & 26-Canton Case Law Aggregator + BGer Eurospider (`https://entscheidsuche.ch`)
+3. **Built-in MCP Prompts:** Leverage `verify_citations_in_draft`, `research_statute_and_precedent`, and `map_court_hierarchy`.
